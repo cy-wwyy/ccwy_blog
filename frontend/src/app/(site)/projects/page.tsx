@@ -19,6 +19,14 @@ type Project = {
 // 新增项目只改这个数组：静态子应用放 /<name>/ 下，独立构建、独立部署
 const projects: Project[] = [
   {
+    name: "掂量 · Heft",
+    summary:
+      "输入一个金额，把它还原成实体现金——厚度、重量、体积。1 万是 1 厘米厚、115 克，1 亿是 1.15 吨、1.19 立方米。可拖拽转视角。",
+    tags: ["Three.js", "Vite", "TypeScript"],
+    href: "/heft/",
+    status: "可用",
+  },
+  {
     name: "简历生成器",
     summary:
       "本地优先的简历编辑器。结构化填写、A4 实时预览，一键导出 PDF / PNG / JSON；数据只存在浏览器里。",
